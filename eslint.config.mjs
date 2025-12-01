@@ -156,5 +156,6 @@ export default defineConfig([
     "src/components/ui",
     "*.config.ts",
     "*.mjs",
+    "src/app/(main)/dashboard/client-dashboard/page.js",
   ]),
 ]);
