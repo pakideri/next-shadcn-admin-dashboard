@@ -27,7 +27,13 @@ export default defineConfig([
       security: securityPlugin,
       prettier: prettier,
       unicorn: unicorn,
-      sonarjs: sonarjs,
+      sonarjs: sonarjs, // Ensure sonarjs is included here
+    },
+    settings: {
+      "import/resolver": {
+        typescript: true,
+        node: true,
+      },
     },
   },
   pluginJs.configs.recommended,
